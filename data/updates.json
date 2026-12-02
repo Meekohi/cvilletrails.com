@@ -54,6 +54,132 @@
       "starts_at": "2026-11-14T14:23:32.159820Z",
       "expires_at": "2026-11-15T00:00:00-05:00",
       "snapshot_sha256": "0ede428c6189cef39d000f8c1a3f89f52b7deca1c0924be312e10f227a63fbf4"
+    },
+    {
+      "id": "08ef8e5ded7f30bc58c6075e",
+      "title": "Chippokes closed through sunrise Dec. 3",
+      "body": "The park is closed through sunrise Thursday, December 3, for resource management.",
+      "kind": "closure",
+      "evidence": "through sunrise on Thursday, Dec. 3.",
+      "system_ids": [
+        "dcr-chippokes-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/chippokes",
+      "source_label": "Chippokes State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-12-02T14:02:20.184507Z",
+      "starts_at": "2026-12-02T14:01:19.910168+00:00",
+      "expires_at": "2026-12-03T08:00:00-05:00",
+      "snapshot_sha256": "48168c956ab29d73b62c78829f2bce7c0eb1e2d3937e6cb895869ba2e30ad93f"
+    },
+    {
+      "id": "4a5cd5695b06c328cf1d0aab",
+      "title": "Kiptopeke closed through sunrise Dec. 4",
+      "body": "The park is closed through sunrise Friday, December 4, for resource management.",
+      "kind": "closure",
+      "evidence": "through sunrise on Friday, Dec. 4.",
+      "system_ids": [
+        "dcr-kiptopeke-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/kiptopeke",
+      "source_label": "Kiptopeke State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-12-02T14:02:20.187011Z",
+      "starts_at": "2026-12-02T14:01:20.032149+00:00",
+      "expires_at": "2026-12-04T08:00:00-05:00",
+      "snapshot_sha256": "7253ebe57603afacb6743b7c95f45ee36443245dde9a2c91b1158dc4c1da0853"
+    },
+    {
+      "id": "7602b7fd9415b34ece7329f3",
+      "title": "Leesylvania park closure Dec. 2",
+      "body": "The entire park is closed Wednesday, December 2, for a managed deer hunt.",
+      "kind": "closure",
+      "evidence": "The park will be closed on Dec. 2 and Dec. 9 for a managed deer hunt.",
+      "system_ids": [
+        "dcr-leesylvania-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/leesylvania",
+      "source_label": "Leesylvania State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-12-02T14:02:20.189544Z",
+      "starts_at": "2026-12-02T14:01:19.919456+00:00",
+      "expires_at": "2026-12-03T00:00:00-05:00",
+      "snapshot_sha256": "12921a02500f6bd42aef3c8b58939d2d5888ebc9f962c94e066e34c72e3904a8"
+    },
+    {
+      "id": "7e9fc0672bf132a686432119",
+      "title": "Leesylvania partial closure Dec. 7–8",
+      "body": "The visitor center parking lot and day-use area will close December 7 and 8 for repaving.",
+      "kind": "closure",
+      "evidence": "The Visitor Center parking lot and the Day Use Area will be closed Dec. 7 and Dec. 8 due to repaving.",
+      "system_ids": [
+        "dcr-leesylvania-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/leesylvania",
+      "source_label": "Leesylvania State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-12-02T14:02:20.192066Z",
+      "starts_at": "2026-12-02T14:01:19.919456+00:00",
+      "expires_at": "2026-12-09T00:00:00-05:00",
+      "snapshot_sha256": "12921a02500f6bd42aef3c8b58939d2d5888ebc9f962c94e066e34c72e3904a8"
+    },
+    {
+      "id": "cbedc1824796929718e95c17",
+      "title": "Leesylvania park closure Dec. 9",
+      "body": "The entire park will close Wednesday, December 9, for a managed deer hunt.",
+      "kind": "closure",
+      "evidence": "The park will be closed on Dec. 2 and Dec. 9 for a managed deer hunt.",
+      "system_ids": [
+        "dcr-leesylvania-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/leesylvania",
+      "source_label": "Leesylvania State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-12-02T14:02:20.194321Z",
+      "starts_at": "2026-12-02T14:01:19.919456+00:00",
+      "expires_at": "2026-12-10T00:00:00-05:00",
+      "snapshot_sha256": "12921a02500f6bd42aef3c8b58939d2d5888ebc9f962c94e066e34c72e3904a8"
+    },
+    {
+      "id": "db49feb98f3a054c46a24125",
+      "title": "Widewater park closure Dec. 2–4",
+      "body": "The park closes at 5:30 p.m. December 2 and is scheduled to reopen at 8 a.m. December 4 after resource management work.",
+      "kind": "closure",
+      "evidence": "closed from 5:30 p.m. on Dec. 2 through 8 a.m. on Dec. 4",
+      "system_ids": [
+        "dcr-widewater-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/widewater",
+      "source_label": "Widewater State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-12-02T14:02:20.196734Z",
+      "starts_at": "2026-12-02T14:01:20.149669+00:00",
+      "expires_at": "2026-12-04T08:00:00-05:00",
+      "snapshot_sha256": "71e813a73902e080e1ec0d6208ce9ab452951e2dde11da5681e0e89da15e6d9b"
+    },
+    {
+      "id": "9467cae9d818b7d14e3a67c3",
+      "title": "Widewater park closure Dec. 9–11",
+      "body": "The park closes at 5:30 p.m. December 9 and is scheduled to reopen at 8 a.m. December 11 after resource management work.",
+      "kind": "closure",
+      "evidence": "from 5:30 p.m. on Dec. 9 through 8 a.m. on Dec. 11",
+      "system_ids": [
+        "dcr-widewater-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/widewater",
+      "source_label": "Widewater State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex",
+      "reviewed_at": "2026-12-02T14:02:20.199080Z",
+      "starts_at": "2026-12-02T14:01:20.149669+00:00",
+      "expires_at": "2026-12-11T08:00:00-05:00",
+      "snapshot_sha256": "71e813a73902e080e1ec0d6208ce9ab452951e2dde11da5681e0e89da15e6d9b"
     }
   ]
 }

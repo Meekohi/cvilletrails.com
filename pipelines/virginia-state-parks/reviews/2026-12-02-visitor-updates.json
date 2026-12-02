@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "kind": "approved-visitor-information-update",
+  "reviewed_at": "2026-12-02T14:01:20.251863+00:00",
+  "source_run": "https://github.com/Meekohi/cvilletrails.com/actions/runs/46847783083",
+  "method": "Rechecked the official visitor-page alert blocks against the current site and December 2 Actions evidence.",
+  "source_verification": [
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/chippokes",
+      "status": 200,
+      "checked_at": "2026-12-02T14:01:19.910168+00:00",
+      "sha256": "48168c956ab29d73b62c78829f2bce7c0eb1e2d3937e6cb895869ba2e30ad93f",
+      "finding": "DCR lists a full park closure through sunrise December 3."
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/grayson-highlands",
+      "status": 200,
+      "checked_at": "2026-12-02T14:01:20.014500+00:00",
+      "sha256": "d0f0165f50add2b9be0bee76d3003857a38443c0b820c6d26f631ee3989e7fcd",
+      "finding": "The November 16–17 closure dates have passed and the current alert block is empty."
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/holliday-lake",
+      "status": 200,
+      "checked_at": "2026-12-02T14:01:20.030247+00:00",
+      "sha256": "5ec6ccbbf537dbdda7cae48c3aacd2833e8bf7389a8d18ef59169c09e3ab00f5",
+      "finding": "DCR still lists the Highway 24 approach closure, directs guests to Hollywood Road, and gives no reopening date."
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/kiptopeke",
+      "status": 200,
+      "checked_at": "2026-12-02T14:01:20.032149+00:00",
+      "sha256": "7253ebe57603afacb6743b7c95f45ee36443245dde9a2c91b1158dc4c1da0853",
+      "finding": "DCR lists a full park closure through sunrise December 4."
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/leesylvania",
+      "status": 200,
+      "checked_at": "2026-12-02T14:01:19.919456+00:00",
+      "sha256": "12921a02500f6bd42aef3c8b58939d2d5888ebc9f962c94e066e34c72e3904a8",
+      "finding": "DCR lists full park closures December 2 and 9 and closes the visitor center parking lot and day-use area December 7–8."
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/machicomoco",
+      "status": 200,
+      "checked_at": "2026-12-02T14:01:20.146757+00:00",
+      "sha256": "2aa7d54a79488b7e40329394e1a9e312ec584e614038454e2f614eb6a25f4897",
+      "finding": "The November 18–19 closure dates have passed and the current alert block is empty."
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/widewater",
+      "status": 200,
+      "checked_at": "2026-12-02T14:01:20.149669+00:00",
+      "sha256": "71e813a73902e080e1ec0d6208ce9ab452951e2dde11da5681e0e89da15e6d9b",
+      "finding": "DCR lists two full park closures, each starting at 5:30 p.m. and ending at 8 a.m. on the published dates."
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/york-river",
+      "status": 200,
+      "checked_at": "2026-12-02T14:01:20.251863+00:00",
+      "sha256": "fdcc740673314219d9c4ea415b5ab6ff789c449fc40f531485be3163b4decdca",
+      "finding": "DCR reports a storm-damaged boardwalk between Majestic Oak Trail and Powhatan Forks North Trail is closed for repairs."
+    }
+  ],
+  "changes": [
+    {
+      "system_id": "dcr-grayson-highlands-state-park",
+      "previous_map_note": "DCR alert checked Nov. 14, 2026: Public access is closed Nov. 16–17 for resource management. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+      "map_note": "Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    },
+    {
+      "system_id": "dcr-holliday-lake-state-park",
+      "previous_map_note": "DCR alert checked Nov. 14, 2026: Bridge work closes the Holliday Lake Road approach from Highway 24 through Nov. 20. Use Hollywood Road for access. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+      "map_note": "DCR alert checked Dec. 2, 2026. Bridge construction closes Holliday Lake Road between Highway 24 and the park. Use Hollywood Road for access. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    },
+    {
+      "system_id": "dcr-machicomoco-state-park",
+      "previous_map_note": "DCR alert checked Nov. 14, 2026: The park is scheduled to close Nov. 18–19 for resource management, with reopening planned for 9 a.m. Nov. 20. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+      "map_note": null
+    },
+    {
+      "system_id": "dcr-york-river-state-park",
+      "previous_map_note": "Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+      "map_note": "DCR alert checked Dec. 2, 2026. Storm damage has closed the boardwalk between Majestic Oak Trail and Powhatan Forks North Trail. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    }
+  ],
+  "notices": [
+    {
+      "id": "08ef8e5ded7f30bc58c6075e",
+      "title": "Chippokes closed through sunrise Dec. 3",
+      "system_ids": [
+        "dcr-chippokes-state-park"
+      ],
+      "starts_at": "2026-12-02T14:01:19.910168+00:00",
+      "expires_at": "2026-12-03T08:00:00-05:00"
+    },
+    {
+      "id": "4a5cd5695b06c328cf1d0aab",
+      "title": "Kiptopeke closed through sunrise Dec. 4",
+      "system_ids": [
+        "dcr-kiptopeke-state-park"
+      ],
+      "starts_at": "2026-12-02T14:01:20.032149+00:00",
+      "expires_at": "2026-12-04T08:00:00-05:00"
+    },
+    {
+      "id": "7602b7fd9415b34ece7329f3",
+      "title": "Leesylvania park closure Dec. 2",
+      "system_ids": [
+        "dcr-leesylvania-state-park"
+      ],
+      "starts_at": "2026-12-02T14:01:19.919456+00:00",
+      "expires_at": "2026-12-03T00:00:00-05:00"
+    },
+    {
+      "id": "7e9fc0672bf132a686432119",
+      "title": "Leesylvania partial closure Dec. 7–8",
+      "system_ids": [
+        "dcr-leesylvania-state-park"
+      ],
+      "starts_at": "2026-12-02T14:01:19.919456+00:00",
+      "expires_at": "2026-12-09T00:00:00-05:00"
+    },
+    {
+      "id": "cbedc1824796929718e95c17",
+      "title": "Leesylvania park closure Dec. 9",
+      "system_ids": [
+        "dcr-leesylvania-state-park"
+      ],
+      "starts_at": "2026-12-02T14:01:19.919456+00:00",
+      "expires_at": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "id": "db49feb98f3a054c46a24125",
+      "title": "Widewater park closure Dec. 2–4",
+      "system_ids": [
+        "dcr-widewater-state-park"
+      ],
+      "starts_at": "2026-12-02T14:01:20.149669+00:00",
+      "expires_at": "2026-12-04T08:00:00-05:00"
+    },
+    {
+      "id": "9467cae9d818b7d14e3a67c3",
+      "title": "Widewater park closure Dec. 9–11",
+      "system_ids": [
+        "dcr-widewater-state-park"
+      ],
+      "starts_at": "2026-12-02T14:01:20.149669+00:00",
+      "expires_at": "2026-12-11T08:00:00-05:00"
+    }
+  ],
+  "notice_timing": "Scheduled notices are visible from review time for trip planning. Sunrise notices expire at 8 a.m. local time as a display cutoff; the notice text uses the published sunrise end time. Whole-day notices expire at midnight after the final affected date."
+}

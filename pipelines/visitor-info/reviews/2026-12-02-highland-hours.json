@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "approved-visitor-information-update",
+  "system_id": "highland",
+  "reviewed_at": "2026-12-02T14:01:20.250930+00:00",
+  "source_run": "https://github.com/Meekohi/cvilletrails.com/actions/runs/46847783083",
+  "source_verification": {
+    "url": "https://highland.org/plan-your-visit/highland-trails/",
+    "status": 200,
+    "checked_at": "2026-12-02T14:01:20.250930+00:00",
+    "sha256": "673a0292405c4ea582d1fa0b6dfd676acf6feb2d69bb6d768b03b156f433e72f",
+    "finding": "The trail page lists 11 a.m.–4 p.m. daily and a 3 p.m. last trail entry. The holiday exceptions remain listed."
+  },
+  "change": {
+    "field": "Hours",
+    "before": "Daily, 9:30 a.m.–4:30 p.m., weather permitting; no trail entry after 3:30 p.m. Closed Thanksgiving, Christmas Eve, Christmas Day and New Year’s Day.",
+    "after": "Daily, 11 a.m.–4 p.m., weather permitting. Last trail entry is 3 p.m. Closed Thanksgiving, Christmas Eve, Christmas Day and New Year’s Day."
+  }
+}

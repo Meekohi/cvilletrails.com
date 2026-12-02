@@ -5345,7 +5345,7 @@
     "context_mode": "area",
     "context_min_zoom": 13,
     "context_max_view_ratio": 6,
-    "info_reviewed_on": "2026-11-03",
+    "info_reviewed_on": "2026-12-02",
     "info_sources": [
       {
         "id": "highland-trails",
@@ -5366,7 +5366,7 @@
     "visitor_info": [
       {
         "label": "Hours",
-        "value": "Daily, 9:30 a.m.–4:30 p.m., weather permitting; no trail entry after 3:30 p.m. Closed Thanksgiving, Christmas Eve, Christmas Day and New Year’s Day.",
+        "value": "Daily, 11 a.m.–4 p.m., weather permitting. Last trail entry is 3 p.m. Closed Thanksgiving, Christmas Eve, Christmas Day and New Year’s Day.",
         "sources": [
           "highland-trails"
         ]
@@ -7739,7 +7739,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Nov. 14, 2026: Public access is closed Nov. 16–17 for resource management. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-high-bridge-trail-state-park",
@@ -8015,7 +8015,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Nov. 14, 2026: Bridge work closes the Holliday Lake Road approach from Highway 24 through Nov. 20. Use Hollywood Road for access. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "DCR alert checked Dec. 2, 2026. Bridge construction closes Holliday Lake Road between Highway 24 and the park. Use Hollywood Road for access. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-hungry-mother-state-park",
@@ -8728,8 +8728,7 @@
       "description": "Context footprint from accepted trail geometry: 300 m buffers, convex hull per connected group, 10 m simplification. Not a legal park boundary.",
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
-    },
-    "map_note": "DCR alert checked Nov. 14, 2026: The park is scheduled to close Nov. 18–19 for resource management, with reopening planned for 9 a.m. Nov. 20. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    }
   },
   {
     "id": "dcr-mason-neck-state-park",
@@ -11829,7 +11828,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "DCR alert checked Dec. 2, 2026. Storm damage has closed the boardwalk between Majestic Oak Trail and Powhatan Forks North Trail. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "warm-springs-mountain",
