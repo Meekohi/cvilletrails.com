@@ -19,3 +19,7 @@ Existing destination: dataset `ck578grpj01232ipbxr2ampjj`, tileset `meekohi.ck57
 ## Publication completed — November 7
 
 The approved release is published to Mapbox, including live and Studio draft styles. The [publication receipt](reviews/2026-11-07-publication.json) records exact plans, upload IDs and stored-data verification. Ordinary public tiles passed all 22 checks, including zooms 10, 12, 14 and 16 for Bear Loop, Tuscarora, a useful short connector, retained PATC geometry and the NPS/ATC centerline. DCR and Rivanna also passed preservation checks. Earlier review receipts marked unpublished remain historical evidence; this publication receipt supersedes their publication status.
+
+## December 21 centerline update
+
+The [McAfee Knob review](reviews/2026-12-21-mcafee-knob.json) records the NPS alignment change on one existing feature. The other 790 features, clipping extent and white trail style remain unchanged.

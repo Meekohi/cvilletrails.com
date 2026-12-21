@@ -10,7 +10,7 @@ from .common import ROOT, configs, digest, now, read_json, write_json
 from .geo import canonical, changes, fingerprint
 from .mapbox import stored_coordinates, target_by_id, validate_plan
 from .overlaps import compare_overlaps, coverage, geometry_tools
-from .state_parks import bounds, clean, global_id, hold_reasons, normalize_trails
+from .state_parks import bounds, clean, global_id, mapped_id, normalize_trails, reviewed_holds
 
 
 def color_key(properties):
@@ -40,10 +40,10 @@ def prepare(source, baseline, config, registry, policy):
         if gid in seen:
             raise ValueError('Duplicate DCR GlobalID')
         seen.add(gid)
-        fid = 'va-state-parks:' + gid
+        fid = mapped_id(original, config)
         props = original['properties']
         park = clean(props.get('LABEL')) or '(unassigned)'
-        reasons = hold_reasons(original, overrides.get(gid, {}).get('properties', {}))
+        reasons = reviewed_holds(original, overrides.get(gid, {}))
         if gid in config.get('held_features', {}):
             reasons.append(config['held_features'][gid])
         park_policy = candidate_config['approved_parks'].get(park)
@@ -82,7 +82,8 @@ def prepare(source, baseline, config, registry, policy):
         elif row['category'] == 'candidate':
             additions.append(normalized_by_id[row['id']])
     # Never silently overwrite or remove a previously published trail in a batch of additions.
-    stale = [f['id'] for f in before['features'] if f['properties'].get('pipeline_id') == config['id'] and f['id'] not in {'va-state-parks:' + gid for gid in seen}]
+    mapped = {row['id'] for row in rows}
+    stale = [f['id'] for f in before['features'] if f['properties'].get('pipeline_id') == config['id'] and f['id'] not in mapped]
     candidate = canonical({'type': 'FeatureCollection', 'features': before['features'] + additions})
     candidate['ingest_report'] = {'state_parks_batch': True, 'publication_authorized': False,
         'source_hash': digest(source), 'candidate_policy_hash': digest(policy), 'pipeline_policy_hash': digest({k:v for k,v in config.items() if k != '_directory'}),
@@ -143,7 +144,7 @@ def build(source_path, inventory, output):
             by_id[fid].setdefault('source_overlaps', []).append(pair)
     features = []
     for original in source['features']:
-        fid = 'va-state-parks:' + global_id(original)
+        fid = mapped_id(original, config)
         row = by_id[fid]
         if not row['geometry_valid']:
             continue

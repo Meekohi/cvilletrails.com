@@ -1,6 +1,7 @@
 import io
 import tempfile
 import unittest
+from http.client import IncompleteRead
 from pathlib import Path
 from unittest.mock import patch
 from urllib.error import HTTPError, URLError
@@ -23,6 +24,21 @@ class RetryTests(unittest.TestCase):
         self.assertEqual(get.call_count, 3)
         self.assertEqual([c.args[0] for c in sleep.call_args_list], [2, 4])
         self.assertEqual([r['attempt'] for r in self.report['retries']], [2, 3])
+
+    def test_truncated_response_retries_only_for_source_reads(self):
+        with patch('maintenance.common.urlopen') as send, patch('maintenance.monitor.time.sleep') as sleep:
+            response = send.return_value.__enter__.return_value
+            response.headers, response.status = {}, 200
+            response.read.side_effect = [IncompleteRead(b'partial'), b'complete']
+            self.assertEqual(self.fetch('https://example.org'), (b'complete', {}, 200))
+            sleep.assert_called_once_with(2)
+            self.assertEqual(send.call_count, 2)
+            send.reset_mock()
+            response.read.side_effect = IncompleteRead(b'partial')
+            with self.assertRaises(RequestError) as caught:
+                request('https://example.org', method='POST', body={})
+            self.assertNotIn('partial', str(caught.exception))
+            send.assert_called_once()
 
     def test_permanent_failures_and_invalid_content_do_not_retry(self):
         for error in [RequestError('HTTP 403', 403), RequestError('HTTP 404', 404), ValueError('invalid content')]:

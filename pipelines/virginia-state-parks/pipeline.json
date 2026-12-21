@@ -535,9 +535,31 @@
         "purple": "#8400a8",
         "yellow": "#ffe800",
         "red": "#ff0000",
-        "none": "#000000"
+        "none": "#000000",
+        "teal": "#008080",
+        "lavender": "#b19cd9",
+        "magenta": "#d500a3",
+        "burgundy": "#800020",
+        "violet": "#883cc4",
+        "dark green": "#236334",
+        "tomato red": "#e74630"
       },
-      "palette_evidence": "Reviewed RGB strokes and blaze legend in lake-anna-avenza-map.pdf. The GIS Connector Trail is Blue although its older PDF line is unlabelled/tan; use current explicit GIS blaze name."
+      "palette_evidence": "Use the December 2026 DCR GIS and public OuterSpatial blaze names with the reviewed statewide display colors. Older PDFs differ. Keep the previous blue connector pending confirmation. See reviews/2026-12-21-lake-anna.json.",
+      "previous_global_ids": {
+        "875be441-6c2e-4c77-87b0-bbc0db999bdc": "9e08c557-6b76-4e90-99d3-cfbc07e89ed2",
+        "f3de44a6-2646-4a5a-aa3c-c673394795ab": "8f473791-1eea-4ff2-854b-ff0f695e7cb5",
+        "ba3e0ebb-49ab-4fa9-b393-98b50818b1ba": "1face15d-e1d1-46f8-841a-7c033ffc3bf0",
+        "c1f48f0c-a5c7-4635-bf62-5290d60f70b8": "f6ddd3cf-47bc-474c-b95e-6d5f94e530d5",
+        "647b0a97-1fb4-40af-ab2f-13bf9e40ec8d": "1c2ad29a-3098-4726-908d-245d343cdff2",
+        "096f7c8e-2a16-4f35-9719-e66fb9130fe9": "c0e4a22a-3151-4dc8-9469-e5ec75f7b0e2",
+        "c4695a9c-3e6b-4547-8753-8afb42adb978": "69de4ba5-f46a-49ee-93fc-539c7317ea7e",
+        "b2a25892-07b6-4ae6-8c91-24b562e9e482": "cd5b1b33-63e7-48c0-ad62-8993c5f18f3a",
+        "ff566244-a025-4e58-a284-ff459493079a": "a085ea9a-204d-4299-96a3-0e09b4fc747e",
+        "bf6144aa-32e0-4ddc-af92-53f89a88e989": "6968c517-bc52-4d2c-a8ec-690635c3cba4",
+        "c5d750a9-0e4f-4339-a063-b7f77edcb7be": "75cd1890-9778-4d7c-8b2a-fbe46f1be160",
+        "37a76972-ad9a-4557-9430-27d1b02153ab": "06c108a3-56d9-4027-bca0-7d40cd7992ab",
+        "ab0bda8c-2d15-4583-9ccd-df778c3d53cf": "a6e8d3d3-1189-4a9a-9bf6-9969134b2fa6"
+      }
     },
     "Bear Creek Lake State Park": {
       "system_id": "dcr-bear-creek-lake-state-park",

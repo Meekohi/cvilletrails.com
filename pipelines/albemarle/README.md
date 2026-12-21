@@ -111,3 +111,7 @@ uv run --with-requirements maintenance/requirements-geo.txt python -m maintenanc
 This is a reproducibility command for the archived inputs, not permission to replay a published plan. Read current journals before any write. The publication probe `node tests/albemarle-publication-browser.mjs` checks actual public tiles across all imported parks and representative zooms 10, 14 and 16; `--fresh` changes only tile cache keys for diagnosis. It checks the original palette, reviewed colors/access, and retained Ragged geometry. For a later update, reconcile against a fresh inventory and use the persisted upstream IDs and lineage, never an old blanket replacement.
 
 Checks: `python3 -m unittest tests.test_albemarle` (geometry cases need the optional dependencies), `python3 -m maintenance validate`, and `node tests/albemarle-review-browser.mjs` with the preview server running. The browser check saves screenshots in `test-results/` and exercises rendered overlays, conflicts, coverage gaps, feedback export, persistence and mobile layout.
+
+## December 21 Humphris Park update
+
+The [Humphris review](reviews/2026-12-21-humphris.json) records the ten former walking segments that County GIS now identifies as pending boundary lines. Four trails remain mapped at the park. The new countywide count is 400.

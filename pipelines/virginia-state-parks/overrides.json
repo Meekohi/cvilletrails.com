@@ -1,6 +1,23 @@
 {
-  "06c108a3-56d9-4027-bca0-7d40cd7992ab": {
-    "properties":{"trail_use":"H"},
-    "evidence":"Lake Anna official paper trail-guide legend identifies Campground Walkway as H (hiking); the GIS usage field is null. Original Trail_User remains unchanged."
+  "37a76972-ad9a-4557-9430-27d1b02153ab": {
+    "properties": {
+      "trail_use": "H"
+    },
+    "evidence": "Lake Anna paper guide lists Campground Walkway as hiking. Asset 803164 has the same geometry as the previous record. Preserve the null Trail_User."
+  },
+  "c1f48f0c-a5c7-4635-bf62-5290d60f70b8": {
+    "reviewed_missing": [
+      "Restrictions"
+    ],
+    "source_sha256": "cf7f222cd72514bd0ffa8a9cfed4c2e256f305d5b491bb5d1b14d7c4bd57d8ac",
+    "evidence": "Approved December 21 for this exact hiking line. DCR also shows it as Open for hiking in the public OuterSpatial view and its geometry is entirely within the DCR park polygon. Preserve null GIS fields. See reviews/2026-12-21-lake-anna.json."
+  },
+  "ba3e0ebb-49ab-4fa9-b393-98b50818b1ba": {
+    "reviewed_missing": [
+      "Restrictions",
+      "outside_park"
+    ],
+    "source_sha256": "49fb135e52a90c0dac6af3d33a32721f4b3d97ba182b1ab93b773e285a2822b6",
+    "evidence": "Approved December 21 for this exact hiking line. DCR also shows it as Open for hiking in the public OuterSpatial view and its geometry is entirely within the DCR park polygon. Preserve null GIS fields. See reviews/2026-12-21-lake-anna.json."
   }
 }

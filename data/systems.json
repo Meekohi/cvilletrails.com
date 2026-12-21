@@ -4650,20 +4650,26 @@
       "note": "Bounds of the existing curated trails; title also requires that network near the map center."
     },
     "description": "Walking routes through Montpelier’s forests, meadows and historic landscape, including the Landmark Forest and a connection toward Grelen.",
-    "info_reviewed_on": "2026-11-03",
+    "info_reviewed_on": "2026-12-21",
     "info_sources": [
       {
         "id": "montpelier",
         "label": "Montpelier trails and visitor rules",
         "url": "https://www.montpelier.org/visit/trails/"
+      },
+      {
+        "id": "montpelier-hours",
+        "label": "Montpelier visitor guidelines and dated hours",
+        "url": "https://www.montpelier.org/visit/visitor-guidelines/"
       }
     ],
     "visitor_info": [
       {
         "label": "Hours",
-        "value": "Tuesday–Sunday, 9 a.m.–4 p.m.; trails follow business hours.",
+        "value": "Trails follow property hours, 9 a.m.–4 p.m. on open days. The regular December schedule is Wednesday–Sunday, with holiday exceptions. In 2027, trails open Wednesday–Sunday from March 3 to May 31 and Tuesday–Sunday from June 1 to Nov. 5. Holiday Mondays during those periods and March 16 are also open.",
         "sources": [
-          "montpelier"
+          "montpelier",
+          "montpelier-hours"
         ]
       },
       {
@@ -5345,7 +5351,7 @@
     "context_mode": "area",
     "context_min_zoom": 13,
     "context_max_view_ratio": 6,
-    "info_reviewed_on": "2026-12-02",
+    "info_reviewed_on": "2026-12-21",
     "info_sources": [
       {
         "id": "highland-trails",
@@ -5513,7 +5519,7 @@
     "area": "Spotsylvania County",
     "description": "Woodland and lakeshore trails with easy and moderate routes, historic sites and lake views. The park offers more than 15 miles of trails; consult the official map for each trail’s uses and difficulty.",
     "bounds": [
-      -77.839591,
+      -77.839491,
       38.094659,
       -77.806212,
       38.140287
@@ -5526,8 +5532,8 @@
     "context_mode": "area",
     "context_min_zoom": 13,
     "context_max_view_ratio": 6,
-    "info_reviewed_on": "2026-11-03",
-    "map_note": "DCR’s alert, checked Nov. 3, 2026, lists a Nov. 2–3 closure for resource management. Check current park alerts before visiting.",
+    "info_reviewed_on": "2026-12-21",
+    "map_note": "Some trail colors and routes in DCR’s December 2026 trail data differ from the older PDF maps. Follow posted blazes and check with the park about the blue Connector Trail.",
     "info_sources": [
       {
         "id": "lake-anna-page",
@@ -5585,9 +5591,9 @@
       "lake-anna-map"
     ],
     "bounds_source": {
-      "description": "Envelope of the 14 reviewed DCR GIS trails, padded 0.001 degrees. Context extent, not a park boundary.",
+      "description": "Extent of 13 current DCR routes and the retained Connector Trail with 0.001 degrees of padding. Used to frame the map.",
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
-      "reviewed_on": "2026-11-03"
+      "reviewed_on": "2026-12-21"
     }
   },
   {
@@ -6589,7 +6595,7 @@
       {
         "id": "trail-map",
         "label": "Official georeferenced trail map (PDF)",
-        "url": "https://www.dcr.virginia.gov/state-parks/document/data/claytor-lake-avenza-map.pdf"
+        "url": "https://www.dcr.virginia.gov/state-parks/document/data/claytor-lake-geo-map.pdf"
       }
     ],
     "visitor_info": [],
@@ -6597,8 +6603,7 @@
       "description": "Context footprint from accepted trail geometry: 300 m buffers, convex hull per connected group, 10 m simplification. Not a legal park boundary.",
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
-    },
-    "map_note": "DCR alert checked Nov. 14, 2026: The park is closed Dec. 12 and Jan. 8–9, 2027 for natural resource management. Check the official park page for current conditions."
+    }
   },
   {
     "id": "dcr-clinch-river-state-park",
@@ -7889,7 +7894,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Nov. 14, 2026: Bridge replacement interrupts the route east of Farmville’s Main Street through Osborne Road during November, affecting access from downtown to High Bridge. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "Confirm bridge access before riding or walking from downtown Farmville to High Bridge. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-holliday-lake-state-park",
@@ -8015,7 +8020,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Dec. 2, 2026. Bridge construction closes Holliday Lake Road between Highway 24 and the park. Use Hollywood Road for access. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "Check current road conditions on the Route 24 approach before driving to the park. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-hungry-mother-state-park",
@@ -8311,7 +8316,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Nov. 14, 2026: The park is scheduled to close Dec. 7–9 for natural resource management. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-kiptopeke-state-park",
@@ -8579,7 +8584,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Nov. 14, 2026: Migratory waterfowl and game-bird hunting may occur around the park during posted seasons; stay on designated trails. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "Hunting for waterfowl and game birds may occur around the park during posted seasons. Stay on designated trails. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-machicomoco-state-park",
@@ -8948,7 +8953,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Nov. 14, 2026: Construction closes Marsh View Trail and its parking area. Drinking water and regular restrooms are unavailable; portable toilets are provided at the visitor center and picnic area. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "DCR alert checked Dec. 21, 2026. Construction closes Marsh View Trail and its parking lot, parts of High Point Trail and the Wilson Springs parking lot. Public restrooms are open until the park closes. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-natural-bridge-state-park",
@@ -9718,7 +9723,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Nov. 14, 2026: Managed deer hunts close the entire park Dec. 7–8. Permitted weekday archery hunting continues in designated areas through Jan. 1; those areas remain open to other visitors. The boat ramp is closed until about 4 p.m. Dec. 12 for the Polar Plunge. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-powhatan-state-park",
@@ -10166,7 +10171,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Nov. 14, 2026: Renovation work closes part of western Kestrel Dell Trail. Follow trailhead notices for the affected section. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "Check trailhead signs for current access to western Kestrel Dell Trail. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-shenandoah-river-state-park",
@@ -11123,7 +11128,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Nov. 14, 2026: The park is closed Nov. 16 and 23 for resource management. Sections of Legacy Loop remain closed until further notice; Gordon Pond Spur provides an alternate route around the pond. Follow trail signs. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "Check trail signs at Legacy Loop near Gordon Pond for current access. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "dcr-twin-lakes-state-park",
@@ -11828,7 +11833,7 @@
       "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
       "reviewed_on": "2026-11-03"
     },
-    "map_note": "DCR alert checked Dec. 2, 2026. Storm damage has closed the boardwalk between Majestic Oak Trail and Powhatan Forks North Trail. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+    "map_note": "DCR alert checked Dec. 21, 2026. Storm damage has closed the boardwalk between Majestic Oak Trail and Powhatan Forks North Trail. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
   },
   {
     "id": "warm-springs-mountain",

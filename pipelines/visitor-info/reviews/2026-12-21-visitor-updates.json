@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "kind": "approved-visitor-information-update",
+  "reviewed_at": "2026-12-21T13:11:31.347077Z",
+  "source_run": "https://github.com/Meekohi/cvilletrails.com/actions/runs/50648673389",
+  "source_verification": [
+    {
+      "url": "https://highland.org/plan-your-visit/highland-trails/",
+      "id": "highland-trails",
+      "checked_at": "2026-12-21T12:57:27.939966Z",
+      "sha256": "2b71c988fcb39bcfa7b3dda3a4bd6257a4aa01d2920272cd9b1f0c69c0339a04",
+      "status": 200
+    },
+    {
+      "url": "https://www.montpelier.org/visit/trails/",
+      "id": "montpelier",
+      "checked_at": "2026-12-21T12:57:27.935523Z",
+      "sha256": "c1ee7fcbf587e1660ed7cd15ed4af43f77991e47c5569b181d8468c1b0b4a9fe",
+      "status": 200
+    },
+    {
+      "url": "https://www.montpelier.org/visit/visitor-guidelines/",
+      "id": "montpelier-hours",
+      "checked_at": "2026-12-21T12:57:28.239143Z",
+      "sha256": "ca3ed349798e8fcfede1706bfad42a45e3513d1cff8359b662c868bf95f1f661",
+      "status": 200
+    }
+  ],
+  "notices": [
+    {
+      "id": "a9dcbe55fd61519198fb27d1",
+      "system_ids": [
+        "highland"
+      ],
+      "title": "Highland closed Jan. 2–28",
+      "starts_at": "2026-12-21T12:57:27.939966Z",
+      "expires_at": "2027-01-29T00:00:00-05:00"
+    },
+    {
+      "id": "b66c23387e4c11517ba6df58",
+      "system_ids": [
+        "montpelier"
+      ],
+      "title": "Montpelier holiday trail hours",
+      "starts_at": "2026-12-21T12:57:28.239143Z",
+      "expires_at": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "id": "4f3d53d5b9f16c4857e429fb",
+      "system_ids": [
+        "montpelier"
+      ],
+      "title": "Montpelier closed Jan. 1–March 2",
+      "starts_at": "2026-12-21T12:57:28.239143Z",
+      "expires_at": "2027-03-03T00:00:00-05:00"
+    }
+  ],
+  "changes": [
+    {
+      "system_id": "montpelier",
+      "fields": {
+        "info_reviewed_on": {
+          "before": "2026-11-03",
+          "after": "2026-12-21"
+        },
+        "info_sources": {
+          "before": [
+            {
+              "id": "montpelier",
+              "label": "Montpelier trails and visitor rules",
+              "url": "https://www.montpelier.org/visit/trails/"
+            }
+          ],
+          "after": [
+            {
+              "id": "montpelier",
+              "label": "Montpelier trails and visitor rules",
+              "url": "https://www.montpelier.org/visit/trails/"
+            },
+            {
+              "id": "montpelier-hours",
+              "label": "Montpelier visitor guidelines and dated hours",
+              "url": "https://www.montpelier.org/visit/visitor-guidelines/"
+            }
+          ]
+        },
+        "visitor_info": {
+          "before": [
+            {
+              "label": "Hours",
+              "value": "Tuesday–Sunday, 9 a.m.–4 p.m.; trails follow business hours.",
+              "sources": [
+                "montpelier"
+              ]
+            },
+            {
+              "label": "Admission",
+              "value": "A tour ticket, property pass or membership is required. The Grelen connector follows both properties’ business hours.",
+              "sources": [
+                "montpelier"
+              ]
+            },
+            {
+              "label": "Dogs",
+              "value": "Keep dogs leashed and remove pet waste.",
+              "sources": [
+                "montpelier"
+              ]
+            },
+            {
+              "label": "Trail use",
+              "value": "Pedestrians only. No bicycles or horses.",
+              "sources": [
+                "montpelier"
+              ]
+            }
+          ],
+          "after": [
+            {
+              "label": "Hours",
+              "value": "Trails follow property hours, 9 a.m.–4 p.m. on open days. The regular December schedule is Wednesday–Sunday, with holiday exceptions. In 2027, trails open Wednesday–Sunday from March 3 to May 31 and Tuesday–Sunday from June 1 to Nov. 5. Holiday Mondays during those periods and March 16 are also open.",
+              "sources": [
+                "montpelier",
+                "montpelier-hours"
+              ]
+            },
+            {
+              "label": "Admission",
+              "value": "A tour ticket, property pass or membership is required. The Grelen connector follows both properties’ business hours.",
+              "sources": [
+                "montpelier"
+              ]
+            },
+            {
+              "label": "Dogs",
+              "value": "Keep dogs leashed and remove pet waste.",
+              "sources": [
+                "montpelier"
+              ]
+            },
+            {
+              "label": "Trail use",
+              "value": "Pedestrians only. No bicycles or horses.",
+              "sources": [
+                "montpelier"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "system_id": "highland",
+      "fields": {
+        "info_reviewed_on": {
+          "before": "2026-12-02",
+          "after": "2026-12-21"
+        }
+      }
+    }
+  ],
+  "method": "Show approved notices in advance for trip planning. Use midnight Eastern for the display cutoffs.",
+  "review_notes": [
+    "The dated Montpelier visitor guidelines control over the conflicting footer. Trail access follows property hours. The schedule is monitored separately.",
+    "Highland already lists holiday closures. Project work adds January 2–28."
+  ]
+}

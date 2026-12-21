@@ -2,6 +2,7 @@ import hashlib
 import json
 import os
 import re
+from http.client import IncompleteRead
 from pathlib import Path
 from datetime import datetime, timezone
 from urllib.request import Request, urlopen
@@ -69,9 +70,9 @@ def request(url, method='GET', body=None, headers=None, limit=20_000_000, timeou
         try:
             code = json.loads(error.read(4096)).get('error', {}).get('code')
             if isinstance(code, str) and re.fullmatch(r'[a-z_]{1,80}', code): detail = f' ({code})'
-        except (ValueError, AttributeError): pass
+        except (ValueError, AttributeError, IncompleteRead): pass
         raise RequestError(f'HTTP {error.code} from remote service{detail}', error.code) from None
-    except (URLError, TimeoutError):
+    except (URLError, TimeoutError, IncompleteRead):
         raise RequestError('Network request failed or timed out') from None
 
 

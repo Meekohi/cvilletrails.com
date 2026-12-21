@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "kind": "reviewed-trail-publication",
+  "source_run": "https://github.com/Meekohi/cvilletrails.com/actions/runs/50648673389",
+  "approved_on": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
+      "id": "trails-gis",
+      "checked_at": "2026-12-21T12:57:26.474541Z",
+      "sha256": "6e01aedf79d92e667092fd28a002d993e44aa5959870e5a0f98d05d869f7d426",
+      "status": 200
+    },
+    {
+      "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/VSP_Trails_-VIEW_-_Outer_Spatial_/FeatureServer/0/query?geometry=-77.84%2C38.09%2C-77.8%2C38.15&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+      "checked_at": "2026-12-21T12:58:37.924557Z",
+      "file": "vsp-public.geojson",
+      "sha256": "6ee9970a0a7d568fa62cc425b31015646d08d464a667cc09fddf8a03008b1590"
+    },
+    {
+      "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Boundary/FeatureServer/3/query?geometry=-77.84%2C38.09%2C-77.8%2C38.15&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+      "checked_at": "2026-12-21T12:59:22.800502Z",
+      "sha256": "fa98c2c95b7678db20884c3e53582bddb822d1b5e88707282dfff7722ec3fc5b"
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/document/data/trail-guide-lakeanna.pdf",
+      "id": "lake-anna-guide",
+      "checked_at": "2026-12-21T12:57:26.475522Z",
+      "sha256": "ab47f4d51ddf50f4f91a17e1fae52cf504469c67323ae644f9506a5b6c87e2d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/document/data/lake-anna-avenza-map.pdf",
+      "id": "lake-anna-geo",
+      "checked_at": "2026-12-21T12:57:26.885339Z",
+      "sha256": "a568720d992838152d4069b6c2c6b78b9dfb7af5939319fdb54ee02ae0ee44fa",
+      "status": 200
+    }
+  ],
+  "decisions": [
+    "DCR replaced 17 Lake Anna features with 13. Match by asset number and retain each original map ID. Keep the new GlobalID in the upstream fields and source_feature_id. Three former proposals were never mapped.",
+    "Use the current GIS blazes for the 12 changes. Both DCR digital views agree on the lines and blaze names. The PDF legends differ and field blazes have not been verified.",
+    "Preserve the blue Connector Trail, asset 803162, while its absence remains unexplained. Its prior GIS properties stay intact. Preserve the reviewed hiking override on Campground Walkway.",
+    "Fishermans is shorter. Wares Creek is longer and now rated Easy. Gold Hill gains a spur. Sawtooth has a small bend adjustment. The nine other paired geometries match the prior full-precision source.",
+    "Fishermans and Wares Creek are Open for hiking in both services. The Lake Anna park polygon (OBJECTID 21) covers both lines in full. Retain the null fields and require a new review on any change to those exact records.",
+    "Old Pond and Railroad Ford have unchanged alignments with short sections beyond the park polygon (about 28 and 13 m). Both still have an explicit No in outside_park. No routes were extended there."
+  ],
+  "asset_matches": [
+    {
+      "assetid": "803152",
+      "name": "Big Woods Trail",
+      "map_id": "va-state-parks:9e08c557-6b76-4e90-99d3-cfbc07e89ed2",
+      "current_global_id": "875be441-6c2e-4c77-87b0-bbc0db999bdc",
+      "previous_blaze": "Silver",
+      "published_blaze": "Teal",
+      "geometry": "same",
+      "previous_miles": 1.173,
+      "published_miles": 1.173
+    },
+    {
+      "assetid": "803153",
+      "name": "Old Pond Trail",
+      "map_id": "va-state-parks:8f473791-1eea-4ff2-854b-ff0f695e7cb5",
+      "current_global_id": "f3de44a6-2646-4a5a-aa3c-c673394795ab",
+      "previous_blaze": "Blue",
+      "published_blaze": "Lavender",
+      "geometry": "same",
+      "previous_miles": 0.237,
+      "published_miles": 0.237
+    },
+    {
+      "assetid": "803154",
+      "name": "Fishermans Trail",
+      "map_id": "va-state-parks:1face15d-e1d1-46f8-841a-7c033ffc3bf0",
+      "current_global_id": "ba3e0ebb-49ab-4fa9-b393-98b50818b1ba",
+      "previous_blaze": "Orange",
+      "published_blaze": "Dark Green",
+      "geometry": "changed",
+      "previous_miles": 0.972,
+      "published_miles": 0.273,
+      "park_boundary_check": {
+        "outside_m": 0.0,
+        "length_m": 439.4021663337202
+      }
+    },
+    {
+      "assetid": "803155",
+      "name": "Wares Creek Trail",
+      "map_id": "va-state-parks:f6ddd3cf-47bc-474c-b95e-6d5f94e530d5",
+      "current_global_id": "c1f48f0c-a5c7-4635-bf62-5290d60f70b8",
+      "previous_blaze": "White",
+      "published_blaze": "Tomato Red",
+      "geometry": "changed",
+      "previous_miles": 1.025,
+      "published_miles": 1.155,
+      "park_boundary_check": {
+        "outside_m": 0.0,
+        "length_m": 1859.5202230062148
+      }
+    },
+    {
+      "assetid": "803156",
+      "name": "Glenora Trail",
+      "map_id": "va-state-parks:1c2ad29a-3098-4726-908d-245d343cdff2",
+      "current_global_id": "647b0a97-1fb4-40af-ab2f-13bf9e40ec8d",
+      "previous_blaze": "Green",
+      "published_blaze": "Magenta",
+      "geometry": "same",
+      "previous_miles": 1.219,
+      "published_miles": 1.219
+    },
+    {
+      "assetid": "803157",
+      "name": "Sawtooth Trail",
+      "map_id": "va-state-parks:c0e4a22a-3151-4dc8-9469-e5ec75f7b0e2",
+      "current_global_id": "096f7c8e-2a16-4f35-9719-e66fb9130fe9",
+      "previous_blaze": "Tan",
+      "published_blaze": "White",
+      "geometry": "changed",
+      "previous_miles": 2.705,
+      "published_miles": 2.706
+    },
+    {
+      "assetid": "803158",
+      "name": "Pigeon Run Trail",
+      "map_id": "va-state-parks:69de4ba5-f46a-49ee-93fc-539c7317ea7e",
+      "current_global_id": "c4695a9c-3e6b-4547-8753-8afb42adb978",
+      "previous_blaze": "Purple",
+      "published_blaze": "Burgundy",
+      "geometry": "same",
+      "previous_miles": 1.365,
+      "published_miles": 1.365
+    },
+    {
+      "assetid": "803159",
+      "name": "Mill Pond Trail",
+      "map_id": "va-state-parks:cd5b1b33-63e7-48c0-ad62-8993c5f18f3a",
+      "current_global_id": "b2a25892-07b6-4ae6-8c91-24b562e9e482",
+      "previous_blaze": "Blue",
+      "published_blaze": "Orange",
+      "geometry": "same",
+      "previous_miles": 0.741,
+      "published_miles": 0.741
+    },
+    {
+      "assetid": "803160",
+      "name": "Turkey Run Trail",
+      "map_id": "va-state-parks:a085ea9a-204d-4299-96a3-0e09b4fc747e",
+      "current_global_id": "ff566244-a025-4e58-a284-ff459493079a",
+      "previous_blaze": "Yellow",
+      "published_blaze": "Silver",
+      "geometry": "same",
+      "previous_miles": 1.129,
+      "published_miles": 1.129
+    },
+    {
+      "assetid": "803161",
+      "name": "Cedar Run Trail",
+      "map_id": "va-state-parks:6968c517-bc52-4d2c-a8ec-690635c3cba4",
+      "current_global_id": "bf6144aa-32e0-4ddc-af92-53f89a88e989",
+      "previous_blaze": "White",
+      "published_blaze": "Violet",
+      "geometry": "same",
+      "previous_miles": 0.764,
+      "published_miles": 0.764
+    },
+    {
+      "assetid": "803162",
+      "name": "Connector Trail",
+      "map_id": "va-state-parks:5cee5eb7-3f72-478f-a2f3-8e62060ccd36",
+      "current_global_id": null,
+      "previous_blaze": "Blue",
+      "published_blaze": "Blue",
+      "geometry": "absent",
+      "previous_miles": 0.188,
+      "published_miles": 0.188
+    },
+    {
+      "assetid": "803163",
+      "name": "Railroad Ford Trail",
+      "map_id": "va-state-parks:75cd1890-9778-4d7c-8b2a-fbe46f1be160",
+      "current_global_id": "c5d750a9-0e4f-4339-a063-b7f77edcb7be",
+      "previous_blaze": "Red",
+      "published_blaze": "Blue",
+      "geometry": "same",
+      "previous_miles": 1.375,
+      "published_miles": 1.375
+    },
+    {
+      "assetid": "803164",
+      "name": "Campground Walkway Trail",
+      "map_id": "va-state-parks:06c108a3-56d9-4027-bca0-7d40cd7992ab",
+      "current_global_id": "37a76972-ad9a-4557-9430-27d1b02153ab",
+      "previous_blaze": "None",
+      "published_blaze": "None",
+      "geometry": "same",
+      "previous_miles": 0.378,
+      "published_miles": 0.378
+    },
+    {
+      "assetid": "803165",
+      "name": "Gold Hill Trail",
+      "map_id": "va-state-parks:a6e8d3d3-1189-4a9a-9bf6-9969134b2fa6",
+      "current_global_id": "ab0bda8c-2d15-4583-9ccd-df778c3d53cf",
+      "previous_blaze": "White",
+      "published_blaze": "Yellow",
+      "geometry": "changed",
+      "previous_miles": 2.915,
+      "published_miles": 3.084
+    }
+  ],
+  "accepted_geojson_sha256": "e0c90c0ac088b56cef4e3d8ea059133d8f105b8aa80abb604a777e6fb1212d44",
+  "publication": {
+    "target": {
+      "id": "strava",
+      "dataset": "cjd3c6ua70tt52wqjqzmjg4ls",
+      "tileset": "meekohi.cjd3c6ua70tt52wqjqzmjg4ls-9g1hg",
+      "source_layer": "Strava_Sidetrails"
+    },
+    "approval_hash": "5ad510b02e8c558b9f2199c235c7e42f8a7dc61e4b697bdb6aca1ae18bb8951f",
+    "before_hash": "3cceb341029c4ea4edc181555c085acb226ada69c2531bf875952b3d23de9795",
+    "after_hash": "f643513b5237cfda19a94ccd0e21c64396db90788e6361d91375af0ae8ef59c7",
+    "before_count": 1721,
+    "after_count": 1721,
+    "changes": {
+      "added": 0,
+      "changed": 13,
+      "deleted": 0
+    },
+    "upload_id": "cmxxaed771q2j1onmdxlrqhpn",
+    "published_at": "2026-12-21T13:05:22.169784Z",
+    "verification": {
+      "mode": "mapbox-six-decimal-truncation",
+      "stored_hash": "75062aa0744bfcd1f1c7b8fbdc8c2a8f578e8090b0661ba312bf7adeacf3bda5"
+    },
+    "verified_again_at": "2026-12-21T13:07:58.061062Z",
+    "style_unchanged": true,
+    "rivanna_unchanged_count": 72,
+    "rivanna_hash": "4ba781f25967138b8313362c61d59d3c8d0de156fe31945be9887092a7969e13"
+  },
+  "tile_verification": {
+    "checked_at": "2026-12-21T13:08:50.790964Z",
+    "method": "Decoded public Mapbox tiles without cache busting. All sampled tiles matched tiles built from the verified stored dataset.",
+    "tiles_by_zoom": {
+      "10": 1,
+      "12": 2,
+      "14": 5,
+      "16": 12
+    },
+    "verified_features_per_zoom": 14
+  }
+}

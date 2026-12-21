@@ -16,7 +16,7 @@ The user chose **publish Lake Anna; queue the other parks for review**. That ini
 
 | Field | Treatment |
 | --- | --- |
-| `GlobalID` | Canonical UUID; stable feature identity `va-state-parks:<uuid>` |
+| `GlobalID` | Store the current UUID in `source_feature_id`. A reviewed replacement keeps its original `va-state-parks:<uuid>` map ID. |
 | `OBJECTID` | Retained evidence, never used as the stable identity |
 | `LABEL` | Park grouping and explicit approved-park policy |
 | `Trail_Name` | Whitespace normalized into `name`; proposed/reroute/staff names held |
@@ -33,13 +33,11 @@ The item metadata requires credit to Virginia DCR and prohibits redistribution f
 
 ## Lake Anna decisions
 
-[Accepted GeoJSON](data/lake-anna.geojson) contains 14 records, not a full replacement for the shared Mapbox dataset. The three `Proposed/Reroute Trail` records are held even though their GIS status says Open. Campground Walkway's missing use code is resolved to hiking from the official paper guide. Its original null `Trail_User` remains unchanged.
+The [December 21 review](reviews/2026-12-21-lake-anna.json) matched 13 replacement GlobalIDs by DCR asset number. The [accepted GeoJSON](data/lake-anna.geojson) also retains blue Connector Trail 803162 pending confirmation. It is absent from the new feed, along with three proposals that were never published. Preserve the connector when preparing a full supplemental dataset. The new statewide feed has 627 records and yields 505 eligible rows.
 
-The official [paper guide](https://www.dcr.virginia.gov/state-parks/document/data/trail-guide-lakeanna.pdf) has no georeferencing. The separate [Avenza GeoPDF](https://www.dcr.virginia.gov/state-parks/document/data/lake-anna-avenza-map.pdf) does. Its EPSG:2283 projection uses **US survey feet**, so distance comparisons must convert to metres; do not label raw projected lengths or buffers as metres. The captured comparison found almost complete agreement within ten metres, with a small Mill Pond difference. It is screening evidence, not proof of field accuracy.
+The park’s `previous_global_ids` maps each current GlobalID to the UUID of the existing map feature. Use this list only for reviewed matches. Keep the original GIS fields. The paper guide supports the hiking override for Campground Walkway. For Fishermans and Wares Creek, DCR’s public feed shows open hiking routes and both lines fall within its park boundary. Only the exact reviewed records may pass with their documented null access fields. Any change requires another review.
 
-Lake Anna's palette follows the GeoPDF's blaze colors. The GIS Connector Trail aligns with an unlabeled tan segment in the older GeoPDF but explicitly has a current Blue blaze; that conflict is recorded and the current GIS Blue is used. The paper guide's twelve named trails plus campground walkway account for thirteen entries; the separately named GIS connector makes fourteen imported records.
-
-The current park page lists a November 2–3 resource-management closure despite normal dawn-to-dusk hours and the GIS Open values. The infobox prominently records the alert and review date. Do not infer reopening solely from the calendar or GIS status. Recheck the page and update this static note; it does not expire automatically.
+The December DCR trail service and public OuterSpatial view agree on the 12 changed blazes. The [paper guide](https://www.dcr.virginia.gov/state-parks/document/data/trail-guide-lakeanna.pdf) and [GeoPDF](https://www.dcr.virginia.gov/state-parks/document/data/lake-anna-avenza-map.pdf) show earlier colors. Check posted blazes in the field. The GeoPDF uses EPSG:2283 with US survey feet. Convert distances before comparing them in metres.
 
 ## Repeat source checks and normalization
 

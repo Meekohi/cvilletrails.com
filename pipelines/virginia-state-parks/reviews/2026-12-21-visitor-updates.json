@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "kind": "approved-visitor-information-update",
+  "reviewed_at": "2026-12-21T13:11:31.347453Z",
+  "source_run": "https://github.com/Meekohi/cvilletrails.com/actions/runs/50648673389",
+  "source_verification": [
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/lake-anna",
+      "id": "lake-anna-visitor",
+      "checked_at": "2026-12-21T12:57:26.475076Z",
+      "sha256": "728aaf42e7fa9d42ab09b3140f0449daab16291d5c0ea92057f6c4e0a3bc6c94",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/document/data/trail-guide-lakeanna.pdf",
+      "id": "lake-anna-guide",
+      "checked_at": "2026-12-21T12:57:26.475522Z",
+      "sha256": "ab47f4d51ddf50f4f91a17e1fae52cf504469c67323ae644f9506a5b6c87e2d9",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/document/data/lake-anna-avenza-map.pdf",
+      "id": "lake-anna-geo",
+      "checked_at": "2026-12-21T12:57:26.885339Z",
+      "sha256": "a568720d992838152d4069b6c2c6b78b9dfb7af5939319fdb54ee02ae0ee44fa",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/claytor-lake",
+      "id": "dcr-claytor-lake-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:26.906552Z",
+      "sha256": "3e1fa08d04a871070060913647b87a158896facb49cee3656cdb581b3f8fd8ba",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/high-bridge-trail",
+      "id": "dcr-high-bridge-trail-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:27.051433Z",
+      "sha256": "0e39cf5142f82bee141d4a44d416dc04c04f360d149811621c29050e7caf4b30",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/holliday-lake",
+      "id": "dcr-holliday-lake-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:27.118070Z",
+      "sha256": "6fddd09c5c5ed11073a3e71b79d3e714dd0db272f72be00af2b2cc93bc4a4c2b",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/james-river",
+      "id": "dcr-james-river-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:27.238255Z",
+      "sha256": "1c25f0799d5901b00cf79f0170444cf89ebb36213358bff96607bf915671046e",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/leesylvania",
+      "id": "dcr-leesylvania-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:27.313566Z",
+      "sha256": "e8ce1688e1aed69cfde046333fa259ada7bd4509fdd11e55f208396ae3681387",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/mason-neck",
+      "id": "dcr-mason-neck-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:27.409550Z",
+      "sha256": "cc90ae1f68b960e2225043459ee115cfeeb4f8cda4dd26d6c714abe708b288b8",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/pocahontas",
+      "id": "dcr-pocahontas-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:27.577237Z",
+      "sha256": "62a7aa41ce0ebb40ea6b60e316bdb97137cf03f2f47b08d8302c2d9330bc1cd4",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/seven-bends",
+      "id": "dcr-seven-bends-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:27.577425Z",
+      "sha256": "41d3b3d7984d2fedd2ae54638a5ec97575da004ee4a4f341dcbd708f270c5c29",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/sweet-run",
+      "id": "dcr-sweet-run-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:27.767601Z",
+      "sha256": "e5e0c0963342a696a71bbc1bed8ccfa4d04e12af941c7292349a70faed90a284",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/york-river",
+      "id": "dcr-york-river-state-park-visitor",
+      "checked_at": "2026-12-21T12:57:27.773870Z",
+      "sha256": "c183a8fff0df3231dcba7d6d4d249100bc3b3053aca582eeddb9ab7835f20507",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/document/data/claytor-lake-geo-map.pdf",
+      "id": "claytor-geo",
+      "checked_at": "2026-12-21T12:57:28.371611Z",
+      "sha256": "948692ad9b8375485f7ad7e6ede2653528935de9e17c71b94c4c7416aaec147a",
+      "status": 200
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/state-parks/document/data/claytor-lake-avenza-map.pdf",
+      "id": "claytor-old",
+      "checked_at": "2026-12-21T12:57:28.565553Z",
+      "error": "HTTP 404 from remote service"
+    }
+  ],
+  "notices": [
+    {
+      "id": "5c64abd4447350dae0662dd5",
+      "system_ids": [
+        "dcr-claytor-lake-state-park"
+      ],
+      "title": "Claytor Lake closed Jan. 8–9",
+      "starts_at": "2026-12-21T12:57:26.906552Z",
+      "expires_at": "2027-01-10T00:00:00-05:00"
+    },
+    {
+      "id": "7c7700c9d6135e8494084fb6",
+      "system_ids": [
+        "dcr-leesylvania-state-park"
+      ],
+      "title": "Leesylvania closes Bushey Point parking and launch",
+      "starts_at": "2026-12-21T12:57:27.313566Z",
+      "expires_at": "2027-03-30T00:00:00-05:00"
+    },
+    {
+      "id": "880d5587efb881aa3ffd445a",
+      "system_ids": [
+        "dcr-mason-neck-state-park"
+      ],
+      "title": "Mason Neck trail and parking closures",
+      "starts_at": "2026-12-21T12:57:27.409550Z",
+      "expires_at": "2027-01-21T00:00:00-05:00"
+    },
+    {
+      "id": "24759974f0fe0ae9f8c12b3d",
+      "system_ids": [
+        "dcr-pocahontas-state-park"
+      ],
+      "title": "Weekday archery hunting at Pocahontas",
+      "starts_at": "2026-12-21T12:57:27.577237Z",
+      "expires_at": "2027-01-02T00:00:00-05:00"
+    }
+  ],
+  "changes": [
+    {
+      "system_id": "lake-anna",
+      "fields": {
+        "bounds": {
+          "before": [
+            -77.839591,
+            38.094659,
+            -77.806212,
+            38.140287
+          ],
+          "after": [
+            -77.839491,
+            38.094659,
+            -77.806212,
+            38.140287
+          ]
+        },
+        "bounds_source": {
+          "before": {
+            "description": "Envelope of the 14 reviewed DCR GIS trails, padded 0.001 degrees. Context extent, not a park boundary.",
+            "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
+            "reviewed_on": "2026-11-03"
+          },
+          "after": {
+            "description": "Extent of 13 current DCR routes and the retained Connector Trail with 0.001 degrees of padding. Used to frame the map.",
+            "source_url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
+            "reviewed_on": "2026-12-21"
+          }
+        },
+        "info_reviewed_on": {
+          "before": "2026-11-03",
+          "after": "2026-12-21"
+        },
+        "map_note": {
+          "before": "DCR’s alert, checked Nov. 3, 2026, lists a Nov. 2–3 closure for resource management. Check current park alerts before visiting.",
+          "after": "Some trail colors and routes in DCR’s December 2026 trail data differ from the older PDF maps. Follow posted blazes and check with the park about the blue Connector Trail."
+        }
+      }
+    },
+    {
+      "system_id": "dcr-claytor-lake-state-park",
+      "fields": {
+        "info_sources": {
+          "before": [
+            {
+              "id": "park-page",
+              "label": "Official park information and alerts",
+              "url": "https://www.dcr.virginia.gov/state-parks/claytor-lake"
+            },
+            {
+              "id": "trail-map",
+              "label": "Official georeferenced trail map (PDF)",
+              "url": "https://www.dcr.virginia.gov/state-parks/document/data/claytor-lake-avenza-map.pdf"
+            }
+          ],
+          "after": [
+            {
+              "id": "park-page",
+              "label": "Official park information and alerts",
+              "url": "https://www.dcr.virginia.gov/state-parks/claytor-lake"
+            },
+            {
+              "id": "trail-map",
+              "label": "Official georeferenced trail map (PDF)",
+              "url": "https://www.dcr.virginia.gov/state-parks/document/data/claytor-lake-geo-map.pdf"
+            }
+          ]
+        },
+        "map_note": {
+          "before": "DCR alert checked Nov. 14, 2026: The park is closed Dec. 12 and Jan. 8–9, 2027 for natural resource management. Check the official park page for current conditions.",
+          "after": null
+        }
+      }
+    },
+    {
+      "system_id": "dcr-high-bridge-trail-state-park",
+      "fields": {
+        "map_note": {
+          "before": "DCR alert checked Nov. 14, 2026: Bridge replacement interrupts the route east of Farmville’s Main Street through Osborne Road during November, affecting access from downtown to High Bridge. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+          "after": "Confirm bridge access before riding or walking from downtown Farmville to High Bridge. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+        }
+      }
+    },
+    {
+      "system_id": "dcr-holliday-lake-state-park",
+      "fields": {
+        "map_note": {
+          "before": "DCR alert checked Dec. 2, 2026. Bridge construction closes Holliday Lake Road between Highway 24 and the park. Use Hollywood Road for access. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+          "after": "Check current road conditions on the Route 24 approach before driving to the park. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+        }
+      }
+    },
+    {
+      "system_id": "dcr-james-river-state-park",
+      "fields": {
+        "map_note": {
+          "before": "DCR alert checked Nov. 14, 2026: The park is scheduled to close Dec. 7–9 for natural resource management. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+          "after": "Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+        }
+      }
+    },
+    {
+      "system_id": "dcr-leesylvania-state-park",
+      "fields": {
+        "map_note": {
+          "before": "DCR alert checked Nov. 14, 2026: Migratory waterfowl and game-bird hunting may occur around the park during posted seasons; stay on designated trails. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+          "after": "Hunting for waterfowl and game birds may occur around the park during posted seasons. Stay on designated trails. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+        }
+      }
+    },
+    {
+      "system_id": "dcr-mason-neck-state-park",
+      "fields": {
+        "map_note": {
+          "before": "DCR alert checked Nov. 14, 2026: Construction closes Marsh View Trail and its parking area. Drinking water and regular restrooms are unavailable; portable toilets are provided at the visitor center and picnic area. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+          "after": "DCR alert checked Dec. 21, 2026. Construction closes Marsh View Trail and its parking lot, parts of High Point Trail and the Wilson Springs parking lot. Public restrooms are open until the park closes. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+        }
+      }
+    },
+    {
+      "system_id": "dcr-pocahontas-state-park",
+      "fields": {
+        "map_note": {
+          "before": "DCR alert checked Nov. 14, 2026: Managed deer hunts close the entire park Dec. 7–8. Permitted weekday archery hunting continues in designated areas through Jan. 1; those areas remain open to other visitors. The boat ramp is closed until about 4 p.m. Dec. 12 for the Polar Plunge. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+          "after": "Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+        }
+      }
+    },
+    {
+      "system_id": "dcr-seven-bends-state-park",
+      "fields": {
+        "map_note": {
+          "before": "DCR alert checked Nov. 14, 2026: Renovation work closes part of western Kestrel Dell Trail. Follow trailhead notices for the affected section. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+          "after": "Check trailhead signs for current access to western Kestrel Dell Trail. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+        }
+      }
+    },
+    {
+      "system_id": "dcr-sweet-run-state-park",
+      "fields": {
+        "map_note": {
+          "before": "DCR alert checked Nov. 14, 2026: The park is closed Nov. 16 and 23 for resource management. Sections of Legacy Loop remain closed until further notice; Gordon Pond Spur provides an alternate route around the pond. Follow trail signs. Check the official park page for current conditions. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+          "after": "Check trail signs at Legacy Loop near Gordon Pond for current access. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+        }
+      }
+    },
+    {
+      "system_id": "dcr-york-river-state-park",
+      "fields": {
+        "map_note": {
+          "before": "DCR alert checked Dec. 2, 2026. Storm damage has closed the boardwalk between Majestic Oak Trail and Powhatan Forks North Trail. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route.",
+          "after": "DCR alert checked Dec. 21, 2026. Storm damage has closed the boardwalk between Majestic Oak Trail and Powhatan Forks North Trail. Trail coverage is incomplete. Check the official trail map and current park alerts when planning your route."
+        }
+      }
+    }
+  ],
+  "method": "Show approved notices in advance for trip planning. Use midnight Eastern for the display cutoffs.",
+  "review_notes": [
+    "Mason Neck has no stated end date. Recheck by January 20. Its construction alert stays in the park details after the feed cutoff. No drinking water claim.",
+    "DCR specifies until March 30 for Bushey Point. March 30, 2027 is the display cutoff. Confirm actual access with DCR.",
+    "Replace the broken Claytor Lake PDF with the link from its visitor page. Retain GIS Light Green for Hidden Valley Loop pending resolution of Lime Green in the legend.",
+    "Holliday Lake, High Bridge, Seven Bends and Sweet Run no longer display the former restrictions. Avoid reopening claims. Keep the current York River warning.",
+    "Move scheduled closures and archery dates to expiring notices."
+  ]
+}

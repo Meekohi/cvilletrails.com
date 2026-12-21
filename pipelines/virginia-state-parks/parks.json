@@ -33,7 +33,7 @@
     "gis": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",
     "maps_directory": "https://www.dcr.virginia.gov/state-parks/park-trail-maps",
     "visitor_guide": "https://www.dcr.virginia.gov/state-parks/claytor-lake",
-    "georeferenced_pdf": "https://www.dcr.virginia.gov/state-parks/document/data/claytor-lake-avenza-map.pdf"
+    "georeferenced_pdf": "https://www.dcr.virginia.gov/state-parks/document/data/claytor-lake-geo-map.pdf"
   },
   "Clinch River State Park": {
     "gis": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/SP_Trails/FeatureServer/0",

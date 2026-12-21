@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "reviewed-trail-publication",
+  "source_run": "https://github.com/Meekohi/cvilletrails.com/actions/runs/50648673389",
+  "approved_on": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://services2.arcgis.com/khVz7mitcPJHUnlM/arcgis/rest/services/County_Park_Trails_Public/FeatureServer/7",
+      "id": "county-gis",
+      "checked_at": "2026-12-21T12:57:26.473454Z",
+      "sha256": "6125389d70d2ff6042f2e4c1836629c784034ae003323e119783b4e28aefc23e",
+      "status": 200
+    },
+    {
+      "url": "https://services2.arcgis.com/khVz7mitcPJHUnlM/arcgis/rest/services/County_Parks/FeatureServer/0/query?geometry=-78.492%2C38.074%2C-78.490%2C38.076&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=%2A&outSR=4326&f=geojson",
+      "checked_at": "2026-12-21T12:58:37.923472Z",
+      "file": "humphris-park.geojson",
+      "sha256": "05186f13fb70f7b75c1f40255922cc9044c20589ac483f14a5ca682bea93c292"
+    }
+  ],
+  "decisions": [
+    "Remove exactly the ten former Paved Walking Trail segments marked Pending by the County with Boundary in both Trail_Name and Notes. The County park polygon (OBJECTID 2) places each entire segment within 11 m of its edge. These lines total about 169 m.",
+    "Keep the four other Humphris trails and all unrelated features unchanged. No future or pending segments were added."
+  ],
+  "removed": [
+    {
+      "id": "albemarle:e130065b-dfed-4568-a5a4-dc9985a8d937",
+      "global_id": "e130065b-dfed-4568-a5a4-dc9985a8d937",
+      "object_id": 2056,
+      "length_m": 15.02,
+      "source_sha256": "46f698fae43fd714d9e9d3dca8d7c5573eb4836acd5d33e54ac7c82b042af6e3"
+    },
+    {
+      "id": "albemarle:1bf39d88-3a6b-44e9-a00a-998ee8d3acc6",
+      "global_id": "1bf39d88-3a6b-44e9-a00a-998ee8d3acc6",
+      "object_id": 2057,
+      "length_m": 16.31,
+      "source_sha256": "5b713fde0e2de77824c97359375dcc211d4c6ca2a96f52b27ad754a6646b8ac1"
+    },
+    {
+      "id": "albemarle:95183cbf-7c0d-453e-b4c7-edea506f5a2c",
+      "global_id": "95183cbf-7c0d-453e-b4c7-edea506f5a2c",
+      "object_id": 2058,
+      "length_m": 14.22,
+      "source_sha256": "073b40adb9503e3b88215198a95c436519ec8f05ceb6028e90c16033c9a007d9"
+    },
+    {
+      "id": "albemarle:6210b0c4-e072-47ec-9955-a3124462d772",
+      "global_id": "6210b0c4-e072-47ec-9955-a3124462d772",
+      "object_id": 2059,
+      "length_m": 10.06,
+      "source_sha256": "4dcec10ef85ed9dcffd6ef89ef4f739e978079e51f01a334f6b1c96a28a7aafa"
+    },
+    {
+      "id": "albemarle:5b28798c-17c9-4fc7-9e86-08a3c47f355b",
+      "global_id": "5b28798c-17c9-4fc7-9e86-08a3c47f355b",
+      "object_id": 2060,
+      "length_m": 9.89,
+      "source_sha256": "82379d506021ae736a746d1c37d645fbd55cbc9e99fa346085e93d4c4f08bf16"
+    },
+    {
+      "id": "albemarle:2a01d934-d106-420c-af9c-788178632275",
+      "global_id": "2a01d934-d106-420c-af9c-788178632275",
+      "object_id": 2061,
+      "length_m": 30.71,
+      "source_sha256": "85548ef9b2a6bd6fe7744f533669e4cd75ea4b77b68603ff03f4b385a4d50de2"
+    },
+    {
+      "id": "albemarle:1c9bf10a-6f0c-4dbc-b8b9-a95a1f4bdd82",
+      "global_id": "1c9bf10a-6f0c-4dbc-b8b9-a95a1f4bdd82",
+      "object_id": 2062,
+      "length_m": 19.06,
+      "source_sha256": "754ce7c67ad9c1cc4e560aa9d61a72a6b8db86a0ceeb5771c436de0da8fe2abb"
+    },
+    {
+      "id": "albemarle:0ae8b002-53e4-4590-8759-7780b3d3c29b",
+      "global_id": "0ae8b002-53e4-4590-8759-7780b3d3c29b",
+      "object_id": 2063,
+      "length_m": 9.45,
+      "source_sha256": "c0c9239baa8ce8179aec226245f2789bc8e6b7b23c3a213eddd2d9524037df3b"
+    },
+    {
+      "id": "albemarle:bc37956f-d7ae-4937-a47d-b0e74b3c3acc",
+      "global_id": "bc37956f-d7ae-4937-a47d-b0e74b3c3acc",
+      "object_id": 2064,
+      "length_m": 30.68,
+      "source_sha256": "0d9e631de097fd40fa7c323adf854a4d6b247fb414bfb3c925564b505a35408d"
+    },
+    {
+      "id": "albemarle:ac12f862-4698-40c4-9b5f-e9635f69e10b",
+      "global_id": "ac12f862-4698-40c4-9b5f-e9635f69e10b",
+      "object_id": 2066,
+      "length_m": 13.73,
+      "source_sha256": "db90ab008fcc89297c4c0673ff92cbafb25e91bac240a4d18b66d04fb77e7913"
+    }
+  ],
+  "retained_humphris_ids": [
+    "99c224db636f566b988e28236e704b50",
+    "albemarle:6a0cda9d-230b-4dea-a153-cba603a1d8b3",
+    "albemarle:88e56755-a598-4b62-835d-3f778da8f2e7",
+    "cf413511eb8273f6f3d2125813ce8093"
+  ],
+  "publication": {
+    "target": {
+      "id": "albemarle",
+      "dataset": "cjcm3ne8w0os033rw0ceoi0ye",
+      "tileset": "meekohi.cjcm3ne8w0os033rw0ceoi0ye-0bygj",
+      "source_layer": "Albemarle_County_Trails"
+    },
+    "approval_hash": "e6284a2ce1fe74284c6c978c2d8bbeec725575c3eaaabc55e81d7f435bb2f6bb",
+    "before_hash": "002d5a581c35156bac6b5bacee90874893c909a999685706ade15cf4372e371b",
+    "after_hash": "5d3cbc1e3adf93b1812e795da6f7c762f959d744edbd9e0cbacb9c8ced91a72d",
+    "before_count": 410,
+    "after_count": 400,
+    "changes": {
+      "added": 0,
+      "changed": 0,
+      "deleted": 10
+    },
+    "upload_id": "cmxxag38v1q2l1mnmgxc29ixj",
+    "published_at": "2026-12-21T13:06:14.912329Z",
+    "verification": {
+      "mode": "exact",
+      "stored_hash": "5d3cbc1e3adf93b1812e795da6f7c762f959d744edbd9e0cbacb9c8ced91a72d"
+    },
+    "verified_again_at": "2026-12-21T13:08:01.354216Z",
+    "style_unchanged": true,
+    "rivanna_unchanged_count": 72,
+    "rivanna_hash": "4ba781f25967138b8313362c61d59d3c8d0de156fe31945be9887092a7969e13"
+  },
+  "tile_verification": {
+    "checked_at": "2026-12-21T13:08:50.790964Z",
+    "method": "Decoded public Mapbox tiles without cache busting. All sampled tiles matched tiles built from the verified stored dataset.",
+    "tiles_by_zoom": {
+      "10": 1,
+      "12": 1,
+      "14": 1,
+      "16": 2
+    },
+    "verified_features_per_zoom": 4
+  }
+}

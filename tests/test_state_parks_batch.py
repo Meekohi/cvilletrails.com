@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from maintenance.common import write_json
+from maintenance.common import configs, read_json, write_json
 from maintenance.state_parks import normalize_trails
 from maintenance.state_parks_batch import prepare, internal_overlaps
 
@@ -43,6 +43,36 @@ class StateParksBatchTests(unittest.TestCase):
             candidate, rows, _ = prepare(source, baseline, config, {}, {'palette': {'blue': '#004da8'}})
             self.assertEqual(candidate['features'], baseline['features'])
             self.assertEqual(rows[0]['category'], 'existing-change')
+
+    def test_lake_anna_replacements_keep_map_ids_and_preserve_missing_connector(self):
+        config = configs('virginia-state-parks')[0]
+        config['held_features'] = {}  # This fixture includes only Lake Anna.
+        baseline = read_json(config['_directory'] / 'data/lake-anna.geojson')
+        source = {'type': 'FeatureCollection', 'features': []}
+        # Reconstruct the GIS rows from the unmodified upstream fields.
+        generated = {'name', 'color', 'display_color', 'system_id', 'pipeline_id', 'source_id',
+                     'source_feature_id', 'source_url', 'trail_use', 'difficulty', 'attribution'}
+        connector = None
+        for feature in baseline['features']:
+            props = feature['properties']
+            if props['assetid'] == '803162':
+                connector = feature['id']
+                continue
+            self.assertNotEqual(feature['id'], 'va-state-parks:' + props['GlobalID'])
+            source['features'].append({**feature, 'id': props['OBJECTID'],
+                'properties': {k: v for k, v in props.items() if k not in generated}})
+        self.assertIsNotNone(connector)
+        candidate, rows, _ = prepare(source, baseline, config, {}, {})
+        self.assertEqual(candidate['features'], baseline['features'])
+        self.assertEqual([r['category'] for r in rows], ['existing'] * 13)
+        self.assertEqual(candidate['ingest_report']['missing_source_ids_preserved'], [connector])
+        self.assertEqual(candidate['ingest_report']['proposed_additions'], 0)
+        reissued = next(f for f in source['features'] if f['properties']['assetid'] == '803152')
+        previous = config['approved_parks']['Lake Anna State Park']['previous_global_ids']
+        source['features'].append({**reissued, 'properties': {**reissued['properties'],
+            'GlobalID': previous[reissued['properties']['GlobalID']]}})
+        with self.assertRaisesRegex(ValueError, 'Duplicate feature id'):
+            prepare(source, baseline, config, {}, {})
 
     def test_closed_name_ambiguous_color_and_bad_geometry_are_excluded(self):
         with tempfile.TemporaryDirectory() as tmp:

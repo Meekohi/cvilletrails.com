@@ -180,6 +180,132 @@
       "starts_at": "2026-12-02T14:01:20.149669+00:00",
       "expires_at": "2026-12-11T08:00:00-05:00",
       "snapshot_sha256": "71e813a73902e080e1ec0d6208ce9ab452951e2dde11da5681e0e89da15e6d9b"
+    },
+    {
+      "id": "a9dcbe55fd61519198fb27d1",
+      "title": "Highland closed Jan. 2–28",
+      "body": "Project work closes the entire property, including the Rustic Trails, Jan. 2–28, 2027. Highland is also closed on New Year’s Day.",
+      "kind": "closure",
+      "evidence": "closed to the public from January 2 through 28 for project work",
+      "system_ids": [
+        "highland"
+      ],
+      "source_url": "https://highland.org/plan-your-visit/highland-trails/",
+      "source_label": "Highland Rustic Trails visitor guide",
+      "status": "approved",
+      "reviewer": "Codex, approved by site owner in chat",
+      "reviewed_at": "2026-12-21T13:11:31.299443Z",
+      "starts_at": "2026-12-21T12:57:27.939966Z",
+      "expires_at": "2027-01-29T00:00:00-05:00",
+      "snapshot_sha256": "faf6f68135299a10ea59e57cf874d096a6eaa0179665eab7d169623445c08c7d"
+    },
+    {
+      "id": "b66c23387e4c11517ba6df58",
+      "title": "Montpelier holiday trail hours",
+      "body": "The property is closed Dec. 25. Trails are open daily from 9 a.m. to 4 p.m. Dec. 26–31 for visitors with admission or membership.",
+      "kind": "access",
+      "evidence": "December 25 – Closed for Christmas December 26 – December 31 – Open 9:00am -4:00pm",
+      "system_ids": [
+        "montpelier"
+      ],
+      "source_url": "https://www.montpelier.org/visit/visitor-guidelines/",
+      "source_label": "Montpelier visitor guidelines and dated hours",
+      "status": "approved",
+      "reviewer": "Codex, approved by site owner in chat",
+      "reviewed_at": "2026-12-21T13:11:31.311870Z",
+      "starts_at": "2026-12-21T12:57:28.239143Z",
+      "expires_at": "2027-01-01T00:00:00-05:00",
+      "snapshot_sha256": "4a0a5687a1bfebe8558f75173d74f86f3a971e0b50f2c969835892c639bef537"
+    },
+    {
+      "id": "4f3d53d5b9f16c4857e429fb",
+      "title": "Montpelier closed Jan. 1–March 2",
+      "body": "Annual cleaning and restoration close the property, including the trails, Jan. 1–March 2, 2027.",
+      "kind": "closure",
+      "evidence": "January 1 – March 2 – property closed for Annual Cleaning and Restoration",
+      "system_ids": [
+        "montpelier"
+      ],
+      "source_url": "https://www.montpelier.org/visit/visitor-guidelines/",
+      "source_label": "Montpelier visitor guidelines and dated hours",
+      "status": "approved",
+      "reviewer": "Codex, approved by site owner in chat",
+      "reviewed_at": "2026-12-21T13:11:31.314021Z",
+      "starts_at": "2026-12-21T12:57:28.239143Z",
+      "expires_at": "2027-03-03T00:00:00-05:00",
+      "snapshot_sha256": "4a0a5687a1bfebe8558f75173d74f86f3a971e0b50f2c969835892c639bef537"
+    },
+    {
+      "id": "5c64abd4447350dae0662dd5",
+      "title": "Claytor Lake closed Jan. 8–9",
+      "body": "The entire park will close Jan. 8–9, 2027 for natural resource management.",
+      "kind": "closure",
+      "evidence": "The park will be closed Jan. 8-9, 2027 for natural resource management.",
+      "system_ids": [
+        "dcr-claytor-lake-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/claytor-lake",
+      "source_label": "Claytor Lake State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex, approved by site owner in chat",
+      "reviewed_at": "2026-12-21T13:11:31.323674Z",
+      "starts_at": "2026-12-21T12:57:26.906552Z",
+      "expires_at": "2027-01-10T00:00:00-05:00",
+      "snapshot_sha256": "2705f4127de7f24f0d61483d0c24b7c940ca806aef04ee23bde56bcdbd9e8a9f"
+    },
+    {
+      "id": "7c7700c9d6135e8494084fb6",
+      "title": "Leesylvania closes Bushey Point parking and launch",
+      "body": "The Bushey Point parking lots and cartop launch are closed until March 30. Check the park page before planning a trip to Bushey Point.",
+      "kind": "access",
+      "evidence": "The Bushey Point parking lots and cartop launch area will be closed until March 30.",
+      "system_ids": [
+        "dcr-leesylvania-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/leesylvania",
+      "source_label": "Leesylvania State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex, approved by site owner in chat",
+      "reviewed_at": "2026-12-21T13:11:31.329884Z",
+      "starts_at": "2026-12-21T12:57:27.313566Z",
+      "expires_at": "2027-03-30T00:00:00-05:00",
+      "snapshot_sha256": "0c3bd1047dc9ae92e2001ab4005d75cec5882a336fc358319550a4b04a062109"
+    },
+    {
+      "id": "880d5587efb881aa3ffd445a",
+      "title": "Mason Neck trail and parking closures",
+      "body": "Avoid Marsh View Trail and its parking lot, closed sections of High Point Trail and the Wilson Springs parking lot during construction. DCR has given no end date.",
+      "kind": "closure",
+      "evidence": "Parts of High Point Trail and the Wilson Springs parking lot are also closed.",
+      "system_ids": [
+        "dcr-mason-neck-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/mason-neck",
+      "source_label": "Mason Neck State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex, approved by site owner in chat",
+      "reviewed_at": "2026-12-21T13:11:31.336371Z",
+      "starts_at": "2026-12-21T12:57:27.409550Z",
+      "expires_at": "2027-01-21T00:00:00-05:00",
+      "snapshot_sha256": "4607fcfe6a9abfe6b20338d7d4738178d3f44eecb32f36e6a5a7a1c1801648c9"
+    },
+    {
+      "id": "24759974f0fe0ae9f8c12b3d",
+      "title": "Weekday archery hunting at Pocahontas",
+      "body": "Through Jan. 1, permit holders may hunt with a bow on weekdays in designated areas. Those areas remain open to visitors.",
+      "kind": "information",
+      "evidence": "These areas will remain open to public use.",
+      "system_ids": [
+        "dcr-pocahontas-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/pocahontas",
+      "source_label": "Pocahontas State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex, approved by site owner in chat",
+      "reviewed_at": "2026-12-21T13:11:31.344945Z",
+      "starts_at": "2026-12-21T12:57:27.577237Z",
+      "expires_at": "2027-01-02T00:00:00-05:00",
+      "snapshot_sha256": "d7d1bf353051a793767a01a144fd6ff96018eb3518c9e45a85080cb43cf779f8"
     }
   ]
 }

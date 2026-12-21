@@ -23,7 +23,16 @@ def global_id(feature):
     except (ValueError, AttributeError): raise ValueError('DCR feature has no valid stable GlobalID') from None
 
 
-def hold_reasons(feature, override=None):
+def mapped_id(feature, config):
+    """Keep the existing map ID when DCR replaces an explicitly reviewed GlobalID."""
+    gid = global_id(feature)
+    park = clean(feature['properties'].get('LABEL'))
+    policy = config['approved_parks'].get(park, {})
+    mapped = policy.get('previous_global_ids', {}).get(gid, gid)
+    return 'va-state-parks:' + str(UUID(mapped))
+
+
+def hold_reasons(feature, override=None, *, reviewed_missing=()):
     p=feature['properties'];override=override or {}
     reasons=[]
     name=clean(p.get('Trail_Name'))
@@ -35,10 +44,19 @@ def hold_reasons(feature, override=None):
     use=clean(override.get('trail_use',p.get('Trail_User')))
     if use not in USE_CODES: reasons.append('staff, water or ambiguous trail use')
     if clean(p.get('Surfacing')).lower()=='water': reasons.append('water route')
-    if clean(p.get('outside_park')).lower()!='no': reasons.append('outside park or unknown boundary status')
-    if clean(p.get('Restrictions')).lower() not in {'no','none','n/a'}: reasons.append('unknown or special restrictions')
+    if clean(p.get('outside_park')).lower() != 'no' and not (p.get('outside_park') is None and 'outside_park' in reviewed_missing):
+        reasons.append('outside park or unknown boundary status')
+    if clean(p.get('Restrictions')).lower() not in {'no','none','n/a'} and not (p.get('Restrictions') is None and 'Restrictions' in reviewed_missing):
+        reasons.append('unknown or special restrictions')
     if (feature.get('geometry') or {}).get('type') not in {'LineString','MultiLineString'}: reasons.append('missing or unsupported line geometry')
     return reasons
+
+
+def reviewed_holds(feature, rule):
+    missing = rule.get('reviewed_missing', [])
+    if missing and (not rule.get('evidence') or rule.get('source_sha256') != digest(feature)):
+        raise ValueError(f"Reviewed DCR access evidence no longer matches {global_id(feature)}")
+    return hold_reasons(feature, rule.get('properties'), reviewed_missing=missing)
 
 
 def normalize_trails(collection,config,source_id):
@@ -54,7 +72,7 @@ def normalize_trails(collection,config,source_id):
         if not policy: unreviewed[park or '(unassigned)']+=1;continue
         if policy['system_id'] not in config['system_ids']:raise ValueError('Approved park has no registered system audience')
         override=overrides.get(gid,{}).get('properties',{})
-        reasons=hold_reasons(original,override)
+        reasons=reviewed_holds(original, overrides.get(gid, {}))
         if gid in config.get('held_features',{}): reasons.append(config['held_features'][gid])
         if reasons:
             held.append({'global_id':gid,'name':clean(p.get('Trail_Name')),'park':park,'reasons':reasons});continue
@@ -63,7 +81,7 @@ def normalize_trails(collection,config,source_id):
         if color in UNKNOWN_COLORS:color='none'
         palette=policy.get('palette',config.get('palette',{}))
         if color not in palette:raise ValueError(f'Unreviewed blaze color for {park}: {color}')
-        f=copy.deepcopy(original);f['id']='va-state-parks:'+gid
+        f=copy.deepcopy(original);f['id']=mapped_id(original, config)
         f['properties'].update({'name':clean(p['Trail_Name']),'color':color,'display_color':palette[color],
             'system_id':policy['system_id'],'pipeline_id':'virginia-state-parks','source_id':source_id,
             'source_feature_id':gid,'source_url':source['url'],'trail_use':clean(p.get('Trail_User')),
@@ -99,11 +117,11 @@ def queue(collection, registry, config):
     for name,group in sorted(groups.items()):
         policy=config['approved_parks'].get(name);rows=[]
         for original in group:
-            gid=global_id(original);reasons=hold_reasons(original,overrides.get(gid,{}).get('properties',{}));p=original['properties']
+            gid=global_id(original);reasons=reviewed_holds(original, overrides.get(gid, {}));p=original['properties']
             if gid in config.get('held_features',{}): reasons.append(config['held_features'][gid])
             rows.append({'global_id':gid,'name':clean(p.get('Trail_Name')),'status':p.get('Status'),'uses':p.get('Trail_User'),'blaze':p.get('BlazeColor'),'hold_reasons':reasons})
             if (original.get('geometry') or {}).get('type') in {'LineString','MultiLineString'}:
-                f=copy.deepcopy(original);f['id']='va-state-parks:'+gid
+                f=copy.deepcopy(original);f['id']=mapped_id(original, config)
                 f['properties'].update({'review_park':name,'review_held':bool(reasons),'review_reason':'; '.join(reasons),'name':clean(p.get('Trail_Name'))})
                 features.append(f)
         parks.append({'name':name,'bounds':bounds(group),'total':len(group),'eligible':sum(not r['hold_reasons'] for r in rows),

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "kind": "reviewed-trail-publication",
+  "source_run": "https://github.com/Meekohi/cvilletrails.com/actions/runs/50648673389",
+  "approved_on": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/ANST_Centerline/FeatureServer/0",
+      "id": "official-centerline",
+      "checked_at": "2026-12-21T12:57:26.474105Z",
+      "sha256": "79a6497e30aaa499bcc11e854994fa2e925bd7c21affcba2835c611f0cd22335",
+      "status": 200
+    }
+  ],
+  "decisions": [
+    "Adopt the NPS centerline bend near the McAfee Knob approach. The alignment alone does not date construction or establish access.",
+    "The changed line stays inside the accepted extent. Only geometry and Shape__Length changed. The existing ID, white styling and other attributes remain intact."
+  ],
+  "alignment": {
+    "id": "nps-atc:171091c9-6dbe-4304-8316-085466bad5a1",
+    "probe_longitude_latitude": [
+      -80.055801,
+      37.388699
+    ],
+    "max_separation_m": 73.2,
+    "revised_length_beyond_10m_from_previous_m": 268,
+    "before_geometry_sha256": "852d35e35be7daf77b9904ae61f361a6af53fec754151cd381229414a1aef1cf",
+    "after_geometry_sha256": "92ab967fd5361528fb8139d871f5444ee5f264e8f451d58aa7786f565de88829"
+  },
+  "publication": {
+    "target": {
+      "id": "appalachian-trail",
+      "dataset": "ck578grpj01232ipbxr2ampjj",
+      "tileset": "meekohi.ck578grpj01232ipbxr2ampjj-7v6dv",
+      "source_layer": "Appalachian_Trail"
+    },
+    "approval_hash": "8323d1c4cffed5c8270720a1c20b1edd8a6dfcc2576b84b631c92d6847d39197",
+    "before_hash": "2ef54a028a118cc6d12b580f05eec53d0c76fc9364eafa2afdfd94f43fc8346c",
+    "after_hash": "12ec8beccb199bc96a02fb760ce2f0f78b58552544278e6e97d9447519890b25",
+    "before_count": 791,
+    "after_count": 791,
+    "changes": {
+      "added": 0,
+      "changed": 1,
+      "deleted": 0
+    },
+    "upload_id": "cmxxah1wn047l1omz8e15qlkj",
+    "published_at": "2026-12-21T13:07:04.200970Z",
+    "verification": {
+      "mode": "mapbox-six-decimal-truncation",
+      "stored_hash": "21ec0c190490df37233a5045ca483d0f0189f4a61ec8b45bc9ca40f9926ce955"
+    },
+    "verified_again_at": "2026-12-21T13:08:07.195313Z",
+    "style_unchanged": true,
+    "rivanna_unchanged_count": 72,
+    "rivanna_hash": "4ba781f25967138b8313362c61d59d3c8d0de156fe31945be9887092a7969e13"
+  },
+  "tile_verification": {
+    "checked_at": "2026-12-21T13:08:50.790964Z",
+    "method": "Decoded public Mapbox tiles without cache busting. All sampled tiles matched tiles built from the verified stored dataset.",
+    "tiles_by_zoom": {
+      "10": 1,
+      "12": 1,
+      "14": 1,
+      "16": 1
+    },
+    "verified_features_per_zoom": 1
+  }
+}

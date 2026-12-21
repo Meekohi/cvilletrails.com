@@ -198,6 +198,15 @@
       ]
     },
     {
+      "id": "montpelier-hours",
+      "label": "Montpelier visitor guidelines and dated hours",
+      "url": "https://www.montpelier.org/visit/visitor-guidelines/",
+      "kind": "html",
+      "system_ids": [
+        "montpelier"
+      ]
+    },
+    {
       "id": "wintergreen",
       "label": "Nature Foundation hiking guide",
       "url": "https://tnfw.org/resources/hiking-and-walking-trails/",
