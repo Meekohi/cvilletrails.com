@@ -306,6 +306,24 @@
       "starts_at": "2026-12-21T12:57:27.577237Z",
       "expires_at": "2027-01-02T00:00:00-05:00",
       "snapshot_sha256": "d7d1bf353051a793767a01a144fd6ff96018eb3518c9e45a85080cb43cf779f8"
+    },
+    {
+      "id": "539d2248fc931f0968a4f7ac",
+      "title": "Smith Mountain Lake visitor center closed Dec. 24–25",
+      "body": "The visitor center will close for the holiday. Late arrivals can pick up their packets outside the front door. An emergency contact number will be posted there.",
+      "kind": "information",
+      "evidence": "The Park Visitor Center will be closed December 24 & 25",
+      "system_ids": [
+        "dcr-smith-mountain-lake-state-park"
+      ],
+      "source_url": "https://www.dcr.virginia.gov/state-parks/smith-mountain-lake",
+      "source_label": "Smith Mountain Lake State Park visitor information",
+      "status": "approved",
+      "reviewer": "Codex, approved by site owner in chat",
+      "reviewed_at": "2026-12-21T13:24:08.207411Z",
+      "starts_at": "2026-12-21T13:16:31.656640Z",
+      "expires_at": "2026-12-26T00:00:00-05:00",
+      "snapshot_sha256": "df0a70cc85e300623a9aaaad28fa482c92c7efe861f5e5bb3620c34a38db9b9b"
     }
   ]
 }

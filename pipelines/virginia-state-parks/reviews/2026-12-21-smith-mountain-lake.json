@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "approved-visitor-information-update",
+  "reviewed_at": "2026-12-21T13:24:08.207411Z",
+  "source_run": "https://github.com/Meekohi/cvilletrails.com/actions/runs/50808333265",
+  "source_verification": [
+    {
+      "id": "dcr-smith-mountain-lake-state-park-visitor",
+      "url": "https://www.dcr.virginia.gov/state-parks/smith-mountain-lake",
+      "checked_at": "2026-12-21T13:23:29.663127Z",
+      "sha256": "8ca0d9b173a188f9d725b320bd8ccf67b69686c2416ca082192ac42715e705ba",
+      "normalized_sha256": "df0a70cc85e300623a9aaaad28fa482c92c7efe861f5e5bb3620c34a38db9b9b",
+      "status": 200
+    }
+  ],
+  "notices": [
+    {
+      "id": "539d2248fc931f0968a4f7ac",
+      "system_ids": [
+        "dcr-smith-mountain-lake-state-park"
+      ],
+      "title": "Smith Mountain Lake visitor center closed Dec. 24–25",
+      "starts_at": "2026-12-21T13:16:31.656640Z",
+      "expires_at": "2026-12-26T00:00:00-05:00"
+    }
+  ],
+  "changes": [],
+  "review_notes": [
+    "DCR announced a holiday closure for the visitor center only. Keep the park and trail access information unchanged.",
+    "The page gives December 24 and 25 without a year. Use the upcoming 2026 holiday and end the notice at midnight Eastern on December 26."
+  ]
+}
